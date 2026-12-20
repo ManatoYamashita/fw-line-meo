@@ -124,7 +124,7 @@ graph TB
 | Frontend | Next.js ^16 / React ^19（`ts/apps/dashboard-web`・新規） | 運営・代理店向け UI。standalone 出力 | survey-web と同規約 |
 | Frontend Auth | firebase（JS SDK）**新規依存** | `signInWithRedirect` + `getRedirectResult` + GoogleAuthProvider、`getIdToken()` | 当初はポップアップ方式で、redirect 方式は 3rd party storage 分離問題のため不採用だった。authDomain を面と同じドメイン（dashboard.firstweb-works.com）へ移し `/__/auth/` を中継する構成（Issue #146）でその問題が無くなり、ポップアップが前に出ないブラウザで利用者が待たされたため、2026-09-27 に redirect 方式へ移した |
 | Backend | Hono ^4 / @hono/node-server（`ts/apps/dashboard-api`・拡張） | 業務 API 全部＋既存 QR | `hono/cors`（同梱）を新規使用 |
-| Backend Auth | firebase-admin ^13（既存） | `verifyIdToken`＋検証済みクレーム（email / email_verified / sign_in_provider） | 初回ログイン時リンクに使用 |
+| Backend Auth | firebase-admin ^14（既存） | `verifyIdToken`＋検証済みクレーム（email / email_verified / sign_in_provider） | 初回ログイン時リンクに使用 |
 | Shared | `@fwlm/store-identification`（新規パッケージ） | Places 検索＋店舗確定 TX（line-webhook から移設） | FieldMask 変更禁止 |
 | Data | PostgreSQL（Cloud SQL）＋ `@fwlm/db` 拡張 | migration 0005・追加アクセサ | 書込は TS 層所有テーブルのみ |
 | Infra | Cloud Run（dashboard-web 新サービス）/ 既存 dashboard-api | `infra/envs/prod/main.tf`・`push-images.sh`・`deploy.yml` へ追加 | イメージ反映は image-only 契約に従う |
