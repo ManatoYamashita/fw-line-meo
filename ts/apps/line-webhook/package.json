@@ -20,9 +20,9 @@
     "@fwlm/line-report": "workspace:*",
     "@fwlm/observability": "workspace:*",
     "@fwlm/store-identification": "workspace:*",
-    "@hono/node-server": "^2.1.11",
+    "@hono/node-server": "^2.1.13",
     "@line/bot-sdk": "^11",
     "google-auth-library": "^10",
-    "hono": "^4"
+    "hono": "^4.13.27"
   }
 }

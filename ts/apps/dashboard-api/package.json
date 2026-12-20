@@ -14,9 +14,9 @@
     "@fwlm/db": "workspace:*",
     "@fwlm/observability": "workspace:*",
     "@fwlm/store-identification": "workspace:*",
-    "@hono/node-server": "^2.1.11",
-    "firebase-admin": "^13",
-    "hono": "^4",
+    "@hono/node-server": "^2.1.13",
+    "firebase-admin": "^14",
+    "hono": "^4.13.27",
     "qrcode": "^1.5"
   },
   "devDependencies": {

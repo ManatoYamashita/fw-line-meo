@@ -26,7 +26,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@google-cloud/cloud-sql-connector": "^1",
+    "@google-cloud/cloud-sql-connector": "^1.13.2",
     "pg": "^8"
   },
   "devDependencies": {
